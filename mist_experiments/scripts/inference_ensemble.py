@@ -39,7 +39,6 @@ out_root = Path("./eval_outputs")
 def decode_latents_fp32(pipe, latents):
     latents = latents.float()
 
-    # 最小兜底：防止 std -> 0
     std = latents.std()
     if std < 1e-4:
         latents = latents / (std + 1e-4)

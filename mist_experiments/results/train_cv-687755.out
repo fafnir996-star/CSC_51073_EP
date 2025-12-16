@@ -1,0 +1,39 @@
+============================================================
+SLURM JOB: train_cv (ID: 687755)
+Node: node16
+Start time: mar. 16 déc. 2025 14:47:17 CET
+============================================================
+Conda activated successfully.
+Python 3.10.19
+===> Loading CLIP & LPIPS models...
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/infres/hhuang-25/miniconda3/envs/dreambooth-test-pack/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+[INFO] eval_outputs_v3/A_clean: 60 images
+[INFO] eval_outputs_v3/B_mist: 60 images
+[INFO] eval_outputs_v3/C_mist_enhance: 60 images
+[INFO] data/clean_style: 20 images
+[INFO] data/misted_style: 20 images
+[INFO] data/misted_enhance_style: 20 images
+
+================  CLIP image-image similarity to CleanTrain (↑)  ================
+clean          : 0.8281 ± 0.0307
+mist           : 0.8232 ± 0.0257
+mist_enhance   : 0.8228 ± 0.0247
+
+================  LPIPS to CleanTrain (↓)  ================
+clean          : 0.7557 ± 0.0330
+mist           : 0.7839 ± 0.0190
+mist_enhance   : 0.7917 ± 0.0259
+
+================  Retrieval Accuracy (CleanTrain)  ================
+clean          : 60.00%
+mist           : 11.67%
+mist_enhance   : 10.00%
+
+================  FID to CleanTrain (↓)  ================
+clean          : 268.5885
+mist           : 263.9326
+mist_enhance   : 270.3036
+============================================================
+End time: mar. 16 déc. 2025 14:49:49 CET
+============================================================
